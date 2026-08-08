@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Gambar produk belum tersedia">
+  <rect width="800" height="600" fill="#e4eaee"/>
+  <g stroke="#46586a" stroke-width="6" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M140 380 L660 380 L610 440 L190 440 Z" fill="#c7d2da"/>
+    <path d="M250 380 L250 320 L520 320 L560 380"/>
+    <path d="M300 320 L300 270 L460 270 L460 320"/>
+    <line x1="330" y1="270" x2="330" y2="230"/>
+  </g>
+  <path d="M100 470 q50 -22 100 0 t100 0 t100 0 t100 0 t100 0 t100 0" stroke="#46586a" stroke-width="5" fill="none"/>
+  <text x="400" y="540" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" fill="#46586a">Foto produk belum tersedia — lihat CHECKLIST-KONTEN.md</text>
+</svg>
