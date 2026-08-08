@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Katalog Kapal &amp; Perahu FRP — CV Marina Indo Tani</title>
+  <meta name="description" content="Katalog produsen kapal FRP Indonesia: kapal ikan fiberglass TKDN, ambulans laut fiberglass, speedboat patroli, kapal penumpang, kapal kerja, dan perahu nelayan. Filter berdasarkan kategori dan panjang (LOA).">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/main.css">
+</head>
+<body data-root="..">
+  <a class="skip-link" href="#utama" data-i18n="common.skip">Langsung ke konten utama</a>
+
+  <header class="site-header">
+    <div class="wrap header-in">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">MIT</span>
+        <span class="brand-text">
+          <strong>CV Marina Indo Tani</strong>
+          <small data-i18n="brand.tag">Galangan Kapal FRP — Luwuk, Banggai</small>
+        </span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-utama" data-i18n="common.menu">Menu</button>
+      <nav id="nav-utama" class="site-nav" aria-label="Navigasi utama">
+        <ul>
+          <li><a href="../index.html" data-i18n="nav.beranda">Beranda</a></li>
+          <li><a href="index.html" aria-current="page" data-i18n="nav.produk">Produk</a></li>
+          <li><a href="../kapabilitas.html" data-i18n="nav.kapabilitas">Kapabilitas</a></li>
+          <li><a href="../legalitas.html" data-i18n="nav.legalitas">Legalitas &amp; TKDN</a></li>
+          <li><a href="../proyek.html" data-i18n="nav.proyek">Rekam Jejak</a></li>
+          <li><a href="../litbang.html" data-i18n="nav.litbang">Litbang</a></li>
+          <li><a href="../kontak.html" data-i18n="nav.kontak">Kontak</a></li>
+        </ul>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Pilih bahasa / Select language">
+        <button type="button" data-lang="id" aria-pressed="true">ID</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="page-head">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Jejak halaman"><a href="../index.html" data-i18n="nav.beranda">Beranda</a> / <span data-i18n="nav.produk">Produk</span></nav>
+      <h1 data-i18n="katalog.h1">Katalog Kapal &amp; Perahu FRP</h1>
+      <p data-i18n="katalog.lead">Seluruh tipe diproduksi di galangan kami di Luwuk, Kabupaten Banggai. Buka halaman detail untuk tabel spesifikasi teknis lengkap, file PDF, dan permintaan penawaran.</p>
+      <p class="badge-tkdn" style="margin-top:1rem"><span class="angka">TKDN 82,90%–86,39%</span> <small data-i18n="badge.acuan">acuan Permenperin No. 35 Tahun 2025</small></p>
+    </div>
+  </div>
+
+  <main id="utama">
+    <section class="block">
+      <div class="wrap">
+        <form class="filter-bar" id="form-filter">
+          <div>
+            <label for="f-kategori" data-i18n="filter.kategori">Kategori</label>
+            <select id="f-kategori">
+              <option value="" data-i18n="filter.semua">Semua kategori</option>
+            </select>
+          </div>
+          <div>
+            <label for="f-loa" data-i18n="filter.loa">Rentang panjang (LOA)</label>
+            <select id="f-loa">
+              <option value="" data-i18n="filter.loa.semua">Semua panjang</option>
+              <option value="0-7">&lt; 7 m</option>
+              <option value="7-12">7 – 12 m</option>
+              <option value="12-17">12 – 17 m</option>
+              <option value="17-999">&gt; 17 m</option>
+            </select>
+          </div>
+          <p class="filter-count" id="jumlah-hasil" aria-live="polite"></p>
+        </form>
+
+        <div class="grid grid-3" id="grid-produk">
+          <noscript>
+            <p>Katalog interaktif memerlukan JavaScript. Silakan hubungi kami melalui halaman <a href="../kontak.html">Kontak</a> untuk menerima katalog dan spesifikasi lengkap.</p>
+          </noscript>
+        </div>
+        <p id="pesan-kosong" hidden data-i18n="katalog.kosong">Tidak ada produk yang cocok dengan filter yang dipilih.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <h2>CV Marina Indo Tani</h2>
+        <p data-i18n="footer.tentang">Galangan dan produsen kapal serta perahu FRP dan general contractor di Luwuk, Kabupaten Banggai, Sulawesi Tengah.</p>
+        <p class="badge-tkdn"><span class="angka">TKDN 82,90%–86,39%</span></p>
+      </div>
+      <div>
+        <h2 data-i18n="footer.nav.h">Navigasi</h2>
+        <ul>
+          <li><a href="index.html" data-i18n="nav.produk">Produk</a></li>
+          <li><a href="../kapabilitas.html" data-i18n="nav.kapabilitas">Kapabilitas</a></li>
+          <li><a href="../legalitas.html" data-i18n="nav.legalitas">Legalitas &amp; TKDN</a></li>
+          <li><a href="../proyek.html" data-i18n="nav.proyek">Rekam Jejak</a></li>
+          <li><a href="../litbang.html" data-i18n="nav.litbang">Litbang</a></li>
+          <li><a href="../kontak.html" data-i18n="nav.kontak">Kontak</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 data-i18n="footer.kontak.h">Kontak</h2>
+        <ul>
+          <li data-i18n="footer.alamat">Luwuk, Kabupaten Banggai, Sulawesi Tengah</li>
+          <li><span data-i18n="footer.email">Email:</span> <span class="isi-placeholder">ISI: email resmi</span></li>
+          <li><span data-i18n="footer.wa">WhatsApp:</span> <span class="isi-placeholder">ISI: nomor WhatsApp</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="wrap">&copy; <span id="tahun-footer">2026</span> CV Marina Indo Tani. <span data-i18n="footer.hak">Seluruh hak cipta dilindungi.</span></div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/app.js"></script>
+  <script src="../assets/js/katalog.js"></script>
+</body>
+</html>

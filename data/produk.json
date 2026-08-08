@@ -1,0 +1,382 @@
+{
+  "meta": {
+    "perusahaan": "CV Marina Indo Tani",
+    "lokasi": "Luwuk, Kabupaten Banggai, Sulawesi Tengah",
+    "tkdn_rentang": "82,90%–86,39%",
+    "tkdn_acuan": "Permenperin No. 35 Tahun 2025",
+    "kontak": {
+      "whatsapp": "ISI-NOMOR-WA-FORMAT-62",
+      "email": "ISI-EMAIL-RESMI"
+    },
+    "kategori": [
+      { "slug": "kapal-ikan-frp", "label": "Kapal Ikan FRP", "label_en": "FRP Fishing Vessel" },
+      { "slug": "ambulans-laut", "label": "Ambulans Laut / Kapal Kesehatan", "label_en": "Sea Ambulance / Health Vessel" },
+      { "slug": "speedboat-patroli", "label": "Speedboat & Kapal Patroli", "label_en": "Speedboat & Patrol Vessel" },
+      { "slug": "kapal-penumpang", "label": "Kapal Penumpang / Perintis", "label_en": "Passenger / Pioneer Vessel" },
+      { "slug": "kapal-kerja-tongkang", "label": "Kapal Kerja & Tongkang Layanan", "label_en": "Workboat & Service Barge" },
+      { "slug": "perahu-nelayan-kecil", "label": "Perahu Nelayan Kecil", "label_en": "Small Fishing Boat" }
+    ]
+  },
+  "produk": [
+    {
+      "id": "pnk-05",
+      "nama": "Perahu Nelayan FRP Seri 5 M",
+      "kategori": "perahu-nelayan-kecil",
+      "ringkasan": "Perahu nelayan kecil berbahan FRP untuk penangkapan ikan skala rumah tangga di perairan pantai. Umum diadakan sebagai paket bantuan sarana penangkapan ikan oleh dinas perikanan kabupaten/kota.",
+      "spesifikasi": {
+        "loa_m": "ISI: panjang keseluruhan (m)",
+        "lwl_m": "ISI: panjang garis air (m)",
+        "breadth_m": "ISI: lebar (m)",
+        "depth_m": "ISI: tinggi geladak (m)",
+        "draft_m": "ISI: sarat air (m)",
+        "material_lambung": "FRP (Fiberglass Reinforced Plastic); ISI: jenis resin dan serat penguat",
+        "tebal_laminasi_mm": "ISI: tebal laminasi lambung (mm)",
+        "kapasitas_penumpang": "ISI: jumlah awak/penumpang (orang)",
+        "kapasitas_palka_ton": "ISI: kapasitas muatan ikan (ton)",
+        "mesin_rekomendasi": "ISI: tipe mesin rekomendasi (mis. motor tempel)",
+        "daya_hp": "ISI: daya mesin (HP)",
+        "kecepatan_maks_knot": "ISI: kecepatan maksimum (knot)",
+        "kecepatan_jelajah_knot": "ISI: kecepatan jelajah (knot)",
+        "kapasitas_bbm_liter": "ISI: kapasitas tangki BBM (liter)",
+        "kapasitas_air_tawar_liter": "ISI: kapasitas air tawar (liter)",
+        "jangkauan_nm": "ISI: jangkauan operasi (mil laut)",
+        "berat_kosong_ton": "ISI: berat kosong (ton)",
+        "standar_acuan": "ISI: standar acuan yang dipakai (mis. SNI/spesifikasi teknis dinas)"
+      },
+      "tkdn_persen": "ISI: nilai TKDN tipe ini (rentang sertifikasi 82,90–86,39)",
+      "opsi_kustomisasi": [
+        "Kotak pendingin ikan (cool box) terpasang",
+        "Katir/cadik sesuai kebiasaan nelayan setempat",
+        "ISI: opsi kustomisasi lain yang ditawarkan"
+      ],
+      "aplikasi": [
+        "Bantuan sarana penangkapan ikan dinas perikanan",
+        "Penangkapan ikan skala kecil perairan pantai"
+      ],
+      "gambar": [
+        {
+          "webp": "assets/img/produk/pnk-05-1.webp",
+          "jpg": "assets/img/produk/pnk-05-1.jpg",
+          "alt": "Perahu nelayan FRP seri 5 meter produksi CV Marina Indo Tani tampak samping"
+        }
+      ],
+      "file_spesifikasi_pdf": "assets/docs/spesifikasi-pnk-05.pdf",
+      "catatan_teknis": "ISI: catatan teknis (skema laminasi, metode produksi, kelengkapan standar)"
+    },
+    {
+      "id": "kif-10",
+      "nama": "Kapal Ikan FRP Seri 10 M",
+      "kategori": "kapal-ikan-frp",
+      "ringkasan": "Kapal penangkap ikan lambung FRP untuk operasi perairan pantai, dilengkapi palka ikan dan ruang kemudi. Sesuai untuk program pengadaan kapal perikanan KKP maupun dinas perikanan provinsi/kabupaten.",
+      "spesifikasi": {
+        "loa_m": "ISI: panjang keseluruhan (m)",
+        "lwl_m": "ISI: panjang garis air (m)",
+        "breadth_m": "ISI: lebar (m)",
+        "depth_m": "ISI: tinggi geladak (m)",
+        "draft_m": "ISI: sarat air (m)",
+        "material_lambung": "FRP (Fiberglass Reinforced Plastic); ISI: jenis resin dan serat penguat",
+        "tebal_laminasi_mm": "ISI: tebal laminasi lambung (mm)",
+        "kapasitas_penumpang": "ISI: jumlah awak (orang)",
+        "kapasitas_palka_ton": "ISI: kapasitas palka ikan (ton)",
+        "mesin_rekomendasi": "ISI: merek/tipe mesin rekomendasi",
+        "daya_hp": "ISI: daya mesin (HP)",
+        "kecepatan_maks_knot": "ISI: kecepatan maksimum (knot)",
+        "kecepatan_jelajah_knot": "ISI: kecepatan jelajah (knot)",
+        "kapasitas_bbm_liter": "ISI: kapasitas tangki BBM (liter)",
+        "kapasitas_air_tawar_liter": "ISI: kapasitas air tawar (liter)",
+        "jangkauan_nm": "ISI: jangkauan operasi (mil laut)",
+        "berat_kosong_ton": "ISI: berat kosong (ton)",
+        "standar_acuan": "ISI: standar acuan (mis. jalur klasifikasi BKI, SNI terkait)"
+      },
+      "tkdn_persen": "ISI: nilai TKDN tipe ini (rentang sertifikasi 82,90–86,39)",
+      "opsi_kustomisasi": [
+        "Palka ikan berinsulasi",
+        "Konfigurasi alat tangkap sesuai kebutuhan (pancing, jaring)",
+        "ISI: opsi kustomisasi lain yang ditawarkan"
+      ],
+      "aplikasi": [
+        "Pengadaan kapal perikanan KKP / dinas perikanan",
+        "Usaha penangkapan ikan komersial perairan pantai"
+      ],
+      "gambar": [
+        {
+          "webp": "assets/img/produk/kif-10-1.webp",
+          "jpg": "assets/img/produk/kif-10-1.jpg",
+          "alt": "Kapal ikan FRP seri 10 meter produksi CV Marina Indo Tani tampak samping"
+        }
+      ],
+      "file_spesifikasi_pdf": "assets/docs/spesifikasi-kif-10.pdf",
+      "catatan_teknis": "ISI: catatan teknis (skema laminasi, metode produksi, kelengkapan standar)"
+    },
+    {
+      "id": "kif-16",
+      "nama": "Kapal Ikan FRP Seri 16 M",
+      "kategori": "kapal-ikan-frp",
+      "ringkasan": "Kapal penangkap ikan FRP untuk operasi lepas pantai terbatas dengan palka berinsulasi berkapasitas lebih besar, akomodasi awak, dan ruang mesin dalam. Dirancang untuk pengadaan kapal perikanan tangkap skala menengah.",
+      "spesifikasi": {
+        "loa_m": "ISI: panjang keseluruhan (m)",
+        "lwl_m": "ISI: panjang garis air (m)",
+        "breadth_m": "ISI: lebar (m)",
+        "depth_m": "ISI: tinggi geladak (m)",
+        "draft_m": "ISI: sarat air (m)",
+        "material_lambung": "FRP (Fiberglass Reinforced Plastic); ISI: jenis resin dan serat penguat",
+        "tebal_laminasi_mm": "ISI: tebal laminasi lambung (mm)",
+        "kapasitas_penumpang": "ISI: jumlah awak (orang)",
+        "kapasitas_palka_ton": "ISI: kapasitas palka ikan (ton)",
+        "mesin_rekomendasi": "ISI: merek/tipe mesin dalam rekomendasi",
+        "daya_hp": "ISI: daya mesin (HP)",
+        "kecepatan_maks_knot": "ISI: kecepatan maksimum (knot)",
+        "kecepatan_jelajah_knot": "ISI: kecepatan jelajah (knot)",
+        "kapasitas_bbm_liter": "ISI: kapasitas tangki BBM (liter)",
+        "kapasitas_air_tawar_liter": "ISI: kapasitas air tawar (liter)",
+        "jangkauan_nm": "ISI: jangkauan operasi (mil laut)",
+        "berat_kosong_ton": "ISI: berat kosong (ton)",
+        "standar_acuan": "ISI: standar acuan (mis. jalur klasifikasi BKI, SNI terkait)"
+      },
+      "tkdn_persen": "ISI: nilai TKDN tipe ini (rentang sertifikasi 82,90–86,39)",
+      "opsi_kustomisasi": [
+        "Palka berinsulasi dengan sistem pendingin",
+        "Perangkat navigasi dan komunikasi sesuai spesifikasi pengadaan",
+        "ISI: opsi kustomisasi lain yang ditawarkan"
+      ],
+      "aplikasi": [
+        "Pengadaan kapal perikanan tangkap skala menengah",
+        "Operasi penangkapan ikan lepas pantai terbatas"
+      ],
+      "gambar": [
+        {
+          "webp": "assets/img/produk/kif-16-1.webp",
+          "jpg": "assets/img/produk/kif-16-1.jpg",
+          "alt": "Kapal ikan FRP seri 16 meter produksi CV Marina Indo Tani tampak samping"
+        }
+      ],
+      "file_spesifikasi_pdf": "assets/docs/spesifikasi-kif-16.pdf",
+      "catatan_teknis": "ISI: catatan teknis (skema laminasi, metode produksi, kelengkapan standar)"
+    },
+    {
+      "id": "amb-12",
+      "nama": "Ambulans Laut FRP Seri 12 M",
+      "kategori": "ambulans-laut",
+      "ringkasan": "Kapal kesehatan/ambulans laut lambung FRP untuk layanan rujukan pasien antarpulau. Kabin pasien dengan dudukan tandu, lemari alat kesehatan, dan area pendamping medis. Umum diadakan oleh dinas kesehatan dan pemerintah daerah kepulauan.",
+      "spesifikasi": {
+        "loa_m": "ISI: panjang keseluruhan (m)",
+        "lwl_m": "ISI: panjang garis air (m)",
+        "breadth_m": "ISI: lebar (m)",
+        "depth_m": "ISI: tinggi geladak (m)",
+        "draft_m": "ISI: sarat air (m)",
+        "material_lambung": "FRP (Fiberglass Reinforced Plastic); ISI: jenis resin dan serat penguat",
+        "tebal_laminasi_mm": "ISI: tebal laminasi lambung (mm)",
+        "kapasitas_penumpang": "ISI: kapasitas (pasien + tenaga medis + awak)",
+        "kapasitas_palka_ton": "ISI: tidak berlaku / kapasitas bagasi (ton)",
+        "mesin_rekomendasi": "ISI: merek/tipe mesin rekomendasi",
+        "daya_hp": "ISI: daya mesin (HP)",
+        "kecepatan_maks_knot": "ISI: kecepatan maksimum (knot)",
+        "kecepatan_jelajah_knot": "ISI: kecepatan jelajah (knot)",
+        "kapasitas_bbm_liter": "ISI: kapasitas tangki BBM (liter)",
+        "kapasitas_air_tawar_liter": "ISI: kapasitas air tawar (liter)",
+        "jangkauan_nm": "ISI: jangkauan operasi (mil laut)",
+        "berat_kosong_ton": "ISI: berat kosong (ton)",
+        "standar_acuan": "ISI: standar acuan (mis. jalur klasifikasi BKI, spesifikasi Kemenkes)"
+      },
+      "tkdn_persen": "ISI: nilai TKDN tipe ini (rentang sertifikasi 82,90–86,39)",
+      "opsi_kustomisasi": [
+        "Konfigurasi kabin pasien (jumlah tandu, kursi pendamping)",
+        "Kelengkapan alat kesehatan sesuai spesifikasi pengadaan",
+        "ISI: opsi kustomisasi lain yang ditawarkan"
+      ],
+      "aplikasi": [
+        "Layanan rujukan pasien antarpulau (dinas kesehatan/puskesmas)",
+        "Dukungan layanan kesehatan bergerak wilayah kepulauan"
+      ],
+      "gambar": [
+        {
+          "webp": "assets/img/produk/amb-12-1.webp",
+          "jpg": "assets/img/produk/amb-12-1.jpg",
+          "alt": "Ambulans laut FRP seri 12 meter produksi CV Marina Indo Tani tampak samping"
+        }
+      ],
+      "file_spesifikasi_pdf": "assets/docs/spesifikasi-amb-12.pdf",
+      "catatan_teknis": "ISI: catatan teknis (skema laminasi, tata letak kabin medis, kelengkapan standar)"
+    },
+    {
+      "id": "spb-08",
+      "nama": "Speedboat Patroli FRP Seri 8 M",
+      "kategori": "speedboat-patroli",
+      "ringkasan": "Speedboat FRP kecepatan tinggi untuk patroli perairan, pengawasan sumber daya, dan transportasi cepat personel. Sesuai untuk kebutuhan pengawasan perikanan, satuan polisi perairan daerah, serta dukungan operasi lapangan sektor energi.",
+      "spesifikasi": {
+        "loa_m": "ISI: panjang keseluruhan (m)",
+        "lwl_m": "ISI: panjang garis air (m)",
+        "breadth_m": "ISI: lebar (m)",
+        "depth_m": "ISI: tinggi geladak (m)",
+        "draft_m": "ISI: sarat air (m)",
+        "material_lambung": "FRP (Fiberglass Reinforced Plastic); ISI: jenis resin dan serat penguat",
+        "tebal_laminasi_mm": "ISI: tebal laminasi lambung (mm)",
+        "kapasitas_penumpang": "ISI: kapasitas personel (orang)",
+        "kapasitas_palka_ton": "ISI: tidak berlaku / kapasitas bagasi (ton)",
+        "mesin_rekomendasi": "ISI: merek/tipe motor tempel rekomendasi",
+        "daya_hp": "ISI: daya mesin total (HP)",
+        "kecepatan_maks_knot": "ISI: kecepatan maksimum (knot)",
+        "kecepatan_jelajah_knot": "ISI: kecepatan jelajah (knot)",
+        "kapasitas_bbm_liter": "ISI: kapasitas tangki BBM (liter)",
+        "kapasitas_air_tawar_liter": "ISI: kapasitas air tawar (liter)",
+        "jangkauan_nm": "ISI: jangkauan operasi (mil laut)",
+        "berat_kosong_ton": "ISI: berat kosong (ton)",
+        "standar_acuan": "ISI: standar acuan (mis. jalur klasifikasi BKI, spesifikasi instansi)"
+      },
+      "tkdn_persen": "ISI: nilai TKDN tipe ini (rentang sertifikasi 82,90–86,39)",
+      "opsi_kustomisasi": [
+        "Konfigurasi mesin tunggal atau ganda",
+        "Kanopi/kabin kemudi tertutup",
+        "ISI: opsi kustomisasi lain yang ditawarkan"
+      ],
+      "aplikasi": [
+        "Patroli dan pengawasan perairan (Pemda, pengawasan perikanan)",
+        "Transportasi cepat personel operasi lapangan sektor energi"
+      ],
+      "gambar": [
+        {
+          "webp": "assets/img/produk/spb-08-1.webp",
+          "jpg": "assets/img/produk/spb-08-1.jpg",
+          "alt": "Speedboat patroli FRP seri 8 meter produksi CV Marina Indo Tani tampak samping"
+        }
+      ],
+      "file_spesifikasi_pdf": "assets/docs/spesifikasi-spb-08.pdf",
+      "catatan_teknis": "ISI: catatan teknis (skema laminasi, bentuk lambung planing, kelengkapan standar)"
+    },
+    {
+      "id": "spb-12",
+      "nama": "Kapal Patroli FRP Seri 12 M",
+      "kategori": "speedboat-patroli",
+      "ringkasan": "Kapal patroli FRP dengan kabin kemudi tertutup dan akomodasi terbatas untuk operasi pengawasan berdurasi lebih panjang. Ditujukan bagi instansi pengawasan perairan dan kebutuhan pendukung operasi sektor energi.",
+      "spesifikasi": {
+        "loa_m": "ISI: panjang keseluruhan (m)",
+        "lwl_m": "ISI: panjang garis air (m)",
+        "breadth_m": "ISI: lebar (m)",
+        "depth_m": "ISI: tinggi geladak (m)",
+        "draft_m": "ISI: sarat air (m)",
+        "material_lambung": "FRP (Fiberglass Reinforced Plastic); ISI: jenis resin dan serat penguat",
+        "tebal_laminasi_mm": "ISI: tebal laminasi lambung (mm)",
+        "kapasitas_penumpang": "ISI: kapasitas personel (orang)",
+        "kapasitas_palka_ton": "ISI: tidak berlaku / kapasitas bagasi (ton)",
+        "mesin_rekomendasi": "ISI: merek/tipe mesin rekomendasi",
+        "daya_hp": "ISI: daya mesin total (HP)",
+        "kecepatan_maks_knot": "ISI: kecepatan maksimum (knot)",
+        "kecepatan_jelajah_knot": "ISI: kecepatan jelajah (knot)",
+        "kapasitas_bbm_liter": "ISI: kapasitas tangki BBM (liter)",
+        "kapasitas_air_tawar_liter": "ISI: kapasitas air tawar (liter)",
+        "jangkauan_nm": "ISI: jangkauan operasi (mil laut)",
+        "berat_kosong_ton": "ISI: berat kosong (ton)",
+        "standar_acuan": "ISI: standar acuan (mis. jalur klasifikasi BKI, spesifikasi instansi)"
+      },
+      "tkdn_persen": "ISI: nilai TKDN tipe ini (rentang sertifikasi 82,90–86,39)",
+      "opsi_kustomisasi": [
+        "Perangkat navigasi dan komunikasi sesuai spesifikasi pengadaan",
+        "Konfigurasi akomodasi awak",
+        "ISI: opsi kustomisasi lain yang ditawarkan"
+      ],
+      "aplikasi": [
+        "Patroli pengawasan perairan berdurasi panjang",
+        "Kapal pendukung operasi fasilitas lepas pantai"
+      ],
+      "gambar": [
+        {
+          "webp": "assets/img/produk/spb-12-1.webp",
+          "jpg": "assets/img/produk/spb-12-1.jpg",
+          "alt": "Kapal patroli FRP seri 12 meter produksi CV Marina Indo Tani tampak samping"
+        }
+      ],
+      "file_spesifikasi_pdf": "assets/docs/spesifikasi-spb-12.pdf",
+      "catatan_teknis": "ISI: catatan teknis (skema laminasi, metode produksi, kelengkapan standar)"
+    },
+    {
+      "id": "kpn-15",
+      "nama": "Kapal Penumpang FRP Seri 15 M",
+      "kategori": "kapal-penumpang",
+      "ringkasan": "Kapal penumpang lambung FRP untuk angkutan antarpulau dan rute perintis jarak pendek. Kabin penumpang tertutup dengan kursi tetap, ruang bagasi, dan perlengkapan keselamatan sesuai ketentuan angkutan penyeberangan.",
+      "spesifikasi": {
+        "loa_m": "ISI: panjang keseluruhan (m)",
+        "lwl_m": "ISI: panjang garis air (m)",
+        "breadth_m": "ISI: lebar (m)",
+        "depth_m": "ISI: tinggi geladak (m)",
+        "draft_m": "ISI: sarat air (m)",
+        "material_lambung": "FRP (Fiberglass Reinforced Plastic); ISI: jenis resin dan serat penguat",
+        "tebal_laminasi_mm": "ISI: tebal laminasi lambung (mm)",
+        "kapasitas_penumpang": "ISI: kapasitas penumpang + awak (orang)",
+        "kapasitas_palka_ton": "ISI: kapasitas bagasi/muatan (ton)",
+        "mesin_rekomendasi": "ISI: merek/tipe mesin rekomendasi",
+        "daya_hp": "ISI: daya mesin total (HP)",
+        "kecepatan_maks_knot": "ISI: kecepatan maksimum (knot)",
+        "kecepatan_jelajah_knot": "ISI: kecepatan jelajah (knot)",
+        "kapasitas_bbm_liter": "ISI: kapasitas tangki BBM (liter)",
+        "kapasitas_air_tawar_liter": "ISI: kapasitas air tawar (liter)",
+        "jangkauan_nm": "ISI: jangkauan operasi (mil laut)",
+        "berat_kosong_ton": "ISI: berat kosong (ton)",
+        "standar_acuan": "ISI: standar acuan (mis. jalur klasifikasi BKI, ketentuan Ditjen Hubla)"
+      },
+      "tkdn_persen": "ISI: nilai TKDN tipe ini (rentang sertifikasi 82,90–86,39)",
+      "opsi_kustomisasi": [
+        "Jumlah dan konfigurasi kursi penumpang",
+        "Perlengkapan keselamatan sesuai rute operasi",
+        "ISI: opsi kustomisasi lain yang ditawarkan"
+      ],
+      "aplikasi": [
+        "Angkutan penumpang antarpulau / rute perintis daerah",
+        "Transportasi pegawai dan tamu instansi/korporat"
+      ],
+      "gambar": [
+        {
+          "webp": "assets/img/produk/kpn-15-1.webp",
+          "jpg": "assets/img/produk/kpn-15-1.jpg",
+          "alt": "Kapal penumpang FRP seri 15 meter produksi CV Marina Indo Tani tampak samping"
+        }
+      ],
+      "file_spesifikasi_pdf": "assets/docs/spesifikasi-kpn-15.pdf",
+      "catatan_teknis": "ISI: catatan teknis (skema laminasi, tata letak kabin, kelengkapan standar)"
+    },
+    {
+      "id": "kkt-14",
+      "nama": "Kapal Kerja FRP Seri 14 M",
+      "kategori": "kapal-kerja-tongkang",
+      "ringkasan": "Kapal kerja lambung FRP dengan geladak muat terbuka untuk dukungan pekerjaan konstruksi perairan, angkut material, dan layanan fasilitas pesisir. Dapat dikonfigurasi sebagai tongkang layanan sesuai kebutuhan proyek.",
+      "spesifikasi": {
+        "loa_m": "ISI: panjang keseluruhan (m)",
+        "lwl_m": "ISI: panjang garis air (m)",
+        "breadth_m": "ISI: lebar (m)",
+        "depth_m": "ISI: tinggi geladak (m)",
+        "draft_m": "ISI: sarat air (m)",
+        "material_lambung": "FRP (Fiberglass Reinforced Plastic); ISI: jenis resin dan serat penguat",
+        "tebal_laminasi_mm": "ISI: tebal laminasi lambung (mm)",
+        "kapasitas_penumpang": "ISI: jumlah awak/pekerja (orang)",
+        "kapasitas_palka_ton": "ISI: kapasitas muat geladak (ton)",
+        "mesin_rekomendasi": "ISI: merek/tipe mesin rekomendasi",
+        "daya_hp": "ISI: daya mesin (HP)",
+        "kecepatan_maks_knot": "ISI: kecepatan maksimum (knot)",
+        "kecepatan_jelajah_knot": "ISI: kecepatan jelajah (knot)",
+        "kapasitas_bbm_liter": "ISI: kapasitas tangki BBM (liter)",
+        "kapasitas_air_tawar_liter": "ISI: kapasitas air tawar (liter)",
+        "jangkauan_nm": "ISI: jangkauan operasi (mil laut)",
+        "berat_kosong_ton": "ISI: berat kosong (ton)",
+        "standar_acuan": "ISI: standar acuan (mis. jalur klasifikasi BKI, spesifikasi proyek)"
+      },
+      "tkdn_persen": "ISI: nilai TKDN tipe ini (rentang sertifikasi 82,90–86,39)",
+      "opsi_kustomisasi": [
+        "Konfigurasi geladak muat (rel, penambat, dudukan alat)",
+        "Perlengkapan kerja sesuai kebutuhan proyek",
+        "ISI: opsi kustomisasi lain yang ditawarkan"
+      ],
+      "aplikasi": [
+        "Dukungan pekerjaan konstruksi dan pemeliharaan fasilitas perairan",
+        "Angkut material dan logistik proyek pesisir"
+      ],
+      "gambar": [
+        {
+          "webp": "assets/img/produk/kkt-14-1.webp",
+          "jpg": "assets/img/produk/kkt-14-1.jpg",
+          "alt": "Kapal kerja FRP seri 14 meter produksi CV Marina Indo Tani tampak samping"
+        }
+      ],
+      "file_spesifikasi_pdf": "assets/docs/spesifikasi-kkt-14.pdf",
+      "catatan_teknis": "ISI: catatan teknis (skema laminasi, penguatan geladak muat, kelengkapan standar)"
+    }
+  ]
+}

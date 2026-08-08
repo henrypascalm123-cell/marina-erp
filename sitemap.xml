@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Ganti https://GANTI-DOMAIN.example dengan domain resmi setelah tersedia. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://GANTI-DOMAIN.example/</loc></url>
+  <url><loc>https://GANTI-DOMAIN.example/produk/index.html</loc></url>
+  <url><loc>https://GANTI-DOMAIN.example/produk/detail.html?id=pnk-05</loc></url>
+  <url><loc>https://GANTI-DOMAIN.example/produk/detail.html?id=kif-10</loc></url>
+  <url><loc>https://GANTI-DOMAIN.example/produk/detail.html?id=kif-16</loc></url>
+  <url><loc>https://GANTI-DOMAIN.example/produk/detail.html?id=amb-12</loc></url>
+  <url><loc>https://GANTI-DOMAIN.example/produk/detail.html?id=spb-08</loc></url>
+  <url><loc>https://GANTI-DOMAIN.example/produk/detail.html?id=spb-12</loc></url>
+  <url><loc>https://GANTI-DOMAIN.example/produk/detail.html?id=kpn-15</loc></url>
+  <url><loc>https://GANTI-DOMAIN.example/produk/detail.html?id=kkt-14</loc></url>
+  <url><loc>https://GANTI-DOMAIN.example/kapabilitas.html</loc></url>
+  <url><loc>https://GANTI-DOMAIN.example/legalitas.html</loc></url>
+  <url><loc>https://GANTI-DOMAIN.example/proyek.html</loc></url>
+  <url><loc>https://GANTI-DOMAIN.example/litbang.html</loc></url>
+  <url><loc>https://GANTI-DOMAIN.example/kontak.html</loc></url>
+</urlset>

@@ -1,0 +1,14 @@
+Folder ini menampung file PDF spesifikasi per produk.
+
+Nama file harus sama dengan nilai "file_spesifikasi_pdf" pada data/produk.json:
+  spesifikasi-pnk-05.pdf
+  spesifikasi-kif-10.pdf
+  spesifikasi-kif-16.pdf
+  spesifikasi-amb-12.pdf
+  spesifikasi-spb-08.pdf
+  spesifikasi-spb-12.pdf
+  spesifikasi-kpn-15.pdf
+  spesifikasi-kkt-14.pdf
+
+Lihat CHECKLIST-KONTEN.md di akar repositori untuk daftar lengkap konten
+yang masih harus dilengkapi.
